@@ -1,0 +1,1 @@
+"""Check generation logic for DataGuard."""
